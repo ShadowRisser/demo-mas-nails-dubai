@@ -1,2 +1,3 @@
-# demo-mas-nails-dubai
-Tailored local business demo website for Mas Nails Salon.
+# Mas Nails Salon demo
+
+Tailored local business website demo. Uses stock-style placeholder imagery, not copied Instagram posts.
